@@ -1,0 +1,6 @@
+[tool.pyright]
+venvPath = "/opt/anaconda3/envs"
+venv = "webui"
+pythonVersion = "3.11"
+include = ["."]
+extraPaths = [".", "src", "config"]

@@ -1,0 +1,18 @@
+models:
+  claude-sonnet:
+    id: "global.anthropic.claude-sonnet-4-5-20250929-v1:0"
+    name: "Claude Sonnet 4.5"
+    provider: "anthropic"
+    max_tokens: 4096
+    temperature: 0.7
+
+  claude-haiku:
+    id: "global.anthropic.claude-haiku-4-5-20251001-v1:0"
+    name: "Claude Haiku 4.5"
+    provider: "anthropic"
+    max_tokens: 4096
+    temperature: 0.7
+
+defaults:
+  model: "claude-sonnet"
+  region: "ap-northeast-2"
